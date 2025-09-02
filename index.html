@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Imagem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="corpo">
+        <h1>Galeria de Imagem</h1>
+        <br>
+        <p>Clique em uma miniatura para exibir a imagem ou use os botões para navegar</p>
+
+        <div class="viewer">
+            <button class="nav prev" onclick="mudar(-1)">&#10094;</button>
+            <img id="slide" src="imagens/p1.jpg" alt="Paisagem 1">
+            <button class="nav next" onclick="mudar(1)">&#10095;</button>
+          </div>
+        
+          <div class="thumbs">
+            <img class="thumb" src="https://www.gastronomia.com.br/wp-content/uploads/2023/07/comida-brasileira-10-pratos-tipicos-famosos-do-brasil.jpg" alt="prato 1" onclick="mostrar(0)">
+            <img class="thumb" src="https://hotelrouxinol.com.br/wp-content/uploads/2018/11/253781-5-pratos-da-culinaria-de-santa-catarina-que-voce-deve-provar.jpg" alt="prato 2" onclick="mostrar(1)">
+            <img class="thumb" src="https://cdn.deliway.com.br/blog/base/c57/abe/86d/prato-tipico-espanhol.jpg" alt="prato 3" onclick="mostrar(2)">
+            <img class="thumb" src="https://s2-receitas.glbimg.com/Wluyr5DXNN95AhYJwrd8UxMOHlw=/0x0:1366x768/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_1f540e0b94d8437dbbc39d567a1dee68/internal_photos/bs/2025/7/a/jwmNsPTP2mFc47s4L0tg/bife-ao-molho-acebolado-com-tomate.jpg" alt="prato 4" onclick="mostrar(3)">
+            <img class="thumb" src="https://blog.bartzmoveis.com.br/wp-content/uploads/prato-com-diversas-pecas-comida-japonesa.jpg" alt="prato 5" onclick="mostrar(4)">
+          </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
